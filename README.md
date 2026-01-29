@@ -24,8 +24,7 @@ This framework turns AI into a full autonomous pipeline → flood free high-qual
 - Input: genre, kink list, arc length, mechanics.
 - Output: Full game ZIP ready for itch.io/mirror.
 
-Original seed from ChaosGod208 (HTP Frameworks Collection).  
-Site collection: https://sites.google.com/view/htp-frameworks-collection/homepage  
+Original see from ChaosGod208  
 All Gists: https://gist.github.com/ChaosGod208
 
 Public domain. Flood freely. Raise the baseline.
